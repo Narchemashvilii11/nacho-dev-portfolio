@@ -68,9 +68,14 @@ body {
    padding: 0 10px;
 }
 
+.hero-section h1 {
+   text-align: center;
+}
+
 .title-paragraph {
    color: #2563EB;
    font-weight: 700;
+   text-align: center;
 }
 
 .desc-paragraph {
