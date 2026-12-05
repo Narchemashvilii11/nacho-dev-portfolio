@@ -1,0 +1,223 @@
+@use '../base/variables' as *;
+
+.footer {
+   background-color: $dark;
+   border-top: 1px solid #2A2F33;
+   padding: $container-padding;
+
+   &__top {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 50px;
+      padding-bottom: 10px;
+
+      > * {
+         min-width: 0;
+      }
+
+      @media (max-width: 1150px) {
+         grid-template-columns: repeat(2, minmax(0, 1fr));
+         gap: 30px;
+      }
+
+      @media (max-width: 600px) {
+         grid-template-columns: 1fr;
+      }
+   }
+
+   &__logo {
+      width: 200px;
+      margin-bottom: 10px;
+   }
+
+   &__desc {
+      font-size: $font-size-xs;
+      font-family: $body-font;
+      color: #ffffff;
+      opacity: 0.7;
+      margin-bottom: 10px;
+   }
+
+   &__socials {
+      display: flex;
+   }
+
+   &__social-link {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      border-radius: $radius-full;
+      background: none;
+      padding: 7px;
+      transition: $transition;
+
+      img {
+         width: 20px;
+      }
+
+      &:hover {
+         opacity: 0.8;
+      }
+   }
+
+   &__top-middle {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+
+      @media (max-width: 1150px) {
+         justify-content: flex-start;
+      }
+   }
+
+   &__title {
+      color: #ffffff;
+      font-size: $font-size-sm;
+      font-family: $body-font;
+      margin-bottom: 10px;
+      font-weight: 600;
+   }
+
+   &__link {
+      font-size: $font-size-xs;
+      font-family: $body-font;
+      text-decoration: none;
+      color: #ffffff;
+      opacity: 0.7;
+      line-height: 1.7;
+      transition: $transition;
+
+      &:hover {
+         opacity: 0.5;
+      }
+   }
+
+   &__contact {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+
+      span {
+         font-size: $font-size-xs;
+         font-family: $body-font;
+         text-decoration: none;
+         color: #ffffff;
+         opacity: 0.7;
+         overflow-wrap: anywhere;
+      }
+
+      svg {
+         color: $primary;
+         width: 15px;
+         flex-shrink: 0;
+      }
+   }
+
+   &__subscribe-sec {
+      display: flex;
+      margin-bottom: 10px;
+   }
+
+   &__subscribe-input {
+      font-family: $body-font;
+      font-size: $font-size-sm;
+      padding: $btn-padding;
+      background: $dark-secondary;
+      border-top: 1px solid $border-color;
+      border-left: 1px solid $border-color;
+      border-bottom: 1px solid $border-color;
+      border-right: none;
+      border-radius: 7px 0 0 7px;
+      min-width: 0;
+      width: 100%;
+      color: #ffffff;
+   }
+
+   &__subscribe-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      background-color: $primary;
+      color: $text-primary;
+      padding: 5px 15px;
+      border: none;
+      border-radius: 0 7px 7px 0;
+      text-decoration: none;
+      cursor: pointer;
+      transition: $transition;
+
+      &:hover {
+         background-color: $primary-dark;
+      }
+   }
+
+   &__subscribe-desc {
+      font-size: $font-size-xs;
+      font-family: $body-font;
+      text-decoration: none;
+      color: #ffffff;
+      opacity: 0.7;
+   }
+
+   &__main {
+      border-top: 1px solid $border-color-secondary;
+      display: flex;
+      justify-content: space-between;
+      padding-top: 10px;
+
+      &-copyright, &-link {
+         font-size: $font-size-xs;
+         font-family: $body-font;
+         text-decoration: none;
+         color: #ffffff;
+         opacity: 0.7;
+      }
+
+      &-links {
+         display: flex;
+         gap: 20px;
+
+         @media (max-width: 600px) {
+            flex-wrap: wrap;
+         }
+      }
+
+      &-link {
+         transition: $transition;
+
+         &:hover {
+            opacity: 0.5;
+         }
+      }
+
+      @media (max-width: 600px) {
+         flex-direction: column;
+         gap: 12px;
+      }
+   }
+
+   &-main {
+      p {
+         color: #c6cfde;
+         font-size: 0.7rem;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding-left: 280px;
+      padding-right: 280px;
+   }
+
+   @media (max-width: 900px) {
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}

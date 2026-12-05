@@ -1,0 +1,104 @@
+@use "../base/variables" as *;
+
+.rooms {
+   background: none;
+   width: 100%;
+   padding: $container-padding;
+   margin-bottom: 10px;
+   scroll-margin-top: $scroll-margin-top;
+
+   &__title {
+      font-size: $font-size-xl;
+      margin-bottom: 15px;
+      color: $text-primary;
+   }
+
+   &__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 50px;
+
+      &-card {
+         border-radius: $radius-md;
+         box-shadow: $shadow-sm;
+         transition: $transition;
+         min-width: 0;
+
+         &-img {
+            border-top-left-radius: $radius-md;
+            border-top-right-radius: $radius-md;
+            width: 100%;
+         }
+
+         &-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px 15px 15px;
+         }
+
+         &-name {
+            font-family: $heading-font;
+            font-weight: $font-bold;
+            margin-bottom: 3px;
+         }
+
+         &-price {
+            color: $text-primary;
+            font-family: $body-font;
+            font-size: $font-size-sm;
+         }
+
+         &-btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+            background-color: $primary-xlight;
+            color: $primary-xdark;
+            border-radius: $radius-full;
+            width: 30px;
+            height: 30px;
+            transition: $transition;
+
+            svg {
+               width: 17px;
+            }
+
+            &:hover {
+               background-color: $primary-xdark;
+               color: $primary-xlight;
+               transform: scale(1.05);
+            }
+         }
+
+         &:hover {
+            box-shadow: $shadow-md;
+            transform: translate(0px, -5px);
+         }
+      }
+
+      @media (max-width: 1150px) {
+         grid-template-columns: repeat(2, 1fr);
+         gap: 24px;
+      }
+
+      @media (max-width: 600px) {
+         grid-template-columns: 1fr;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding: $container-padding-l;
+   }
+
+   @media (max-width: 900px) {
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}

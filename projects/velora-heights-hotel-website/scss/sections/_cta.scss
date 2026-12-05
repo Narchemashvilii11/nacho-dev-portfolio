@@ -1,0 +1,81 @@
+@use '../base/variables' as *;
+
+.cta {
+   padding: $container-padding;
+   background-color: $bg-secondary;
+   scroll-margin-top: $scroll-margin-top;
+
+   &__inner {
+      background-image: url(../images/cta-bg.png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      padding: 24px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border-radius: $radius-md;
+   }
+
+   &__title {
+      text-align: center;
+      font-size: $font-size-xl;
+      font-family: $heading-font;
+      letter-spacing: $letter-space-md;
+      margin-bottom: 10px;
+      color: #ffffff;
+
+      @media (max-width: 600px) {
+         font-size: 1.5rem;
+      }
+   }
+
+   &__desc {
+      text-align: center;
+      font-family: $body-font;
+      font-size: $font-size-xs;
+      color: #ffffff;
+      max-width: 450px;
+      margin: 0 auto 10px auto;
+   }
+
+   &__btn {
+      color: $text-primary;
+      background-color: $primary-light;
+      padding: $btn-padding;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-family: $body-font;
+      font-size: $font-size-xs;
+      font-weight: $font-bold;
+      border-radius: $radius-sm;
+      border: none;
+      cursor: pointer;
+      transition: $transition;
+
+      svg {
+         width: 15px;
+      }
+
+      &:hover {
+         background-color: $primary;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding-left: 280px;
+      padding-right: 280px;
+   }
+
+   @media (max-width: 900px) {
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}

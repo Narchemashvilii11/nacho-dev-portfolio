@@ -1,0 +1,144 @@
+@use '../base/variables' as *;
+
+.amenities {
+   padding: $container-padding;
+   background-image: linear-gradient(to right, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../images/amenities-bg.png);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   scroll-margin-top: $scroll-margin-top;
+
+   &__badge {
+      color: $primary-dark;
+      font-family: $body-font;
+      font-weight: $font-bold;
+      font-size: $font-size-xs;
+      margin-bottom: 4px;
+      letter-spacing: $letter-space-md;
+   }
+
+   &__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+   }
+
+   &__title {
+      font-size: $font-size-xl;
+      font-family: $heading-font;
+      font-weight: $font-bold;
+      letter-spacing: $letter-space-md;
+      margin-bottom: 20px;
+      color: #ffffff;
+
+      @media (max-width: 900px) {
+         font-size: 1.5rem;
+      }
+
+      @media (max-width: 600px) {
+         font-size: $font-size-md;
+      }
+   }
+
+   &__btn {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: $primary;
+      font-family: $body-font;
+      font-size: $font-size-sm;
+      transition: $transition;
+
+      span {
+         text-wrap: nowrap;
+
+         @media (max-width: 740px) {
+            display: none;
+         }
+      }
+
+      svg {
+         width: 15px;
+         color: $primary;
+
+         @media (max-width: 740px) {
+            width: 25px;
+         }
+      }
+
+      &:hover {
+         color: $primary-dark;
+      }
+
+      @media (max-width: 740px) {
+         margin-top: -15px;
+      }
+   }
+
+   &__grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 20px;
+
+      @media (max-width: 1150px) {
+         grid-template-columns: repeat(4, 1fr);
+      }
+
+      @media (max-width: 900px) {
+         grid-template-columns: repeat(3, 1fr);
+      }
+
+      @media (max-width: 600px) {
+         grid-template-columns: repeat(2, minmax(0, 1fr));
+         gap: 12px;
+      }
+   }
+
+   &__amenity {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 7px;
+      background-color: rgb(from $dark-secondary r g b / 60%);
+      padding: 15px 0;
+      border: 1px solid $border-color;
+      border-radius: $radius-md;
+      transition: $transition;
+
+      svg {
+         width: 45px;
+         color: $primary;
+      }
+
+      &-name {
+         color: #ffffff;
+         font-family: $body-font;
+         font-size: $font-size-xs;
+      }
+
+      &:hover {
+         border: 1px solid $border-color-secondary;
+         transform: translate(0px, -5px);
+      }
+
+      @media (max-width: 600px) {
+         padding: 15px 8px;
+         text-align: center;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding: $container-padding-l;
+   }
+
+   @media (max-width: 900px) {
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}

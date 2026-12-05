@@ -1,0 +1,63 @@
+// Primary colors
+$primary: #c8954c;
+$primary-light: #e8b76d;
+$primary-xlight: #ebc791;
+$primary-dark: #ac7a3d;
+$primary-xdark: #543b1d;
+
+// Dark colors
+$dark: #171e24;
+$dark-secondary: #29323c;
+
+// Background colors
+$bg-primary: #f7f3ee;
+$bg-secondary: #f0e9e0;
+
+// Text colors
+$text-primary: #171717;
+$text-secondary-light: #414141;
+$text-secondary-dark: #212121;
+
+// Border colors
+$border-color: #42474F;
+$border-color-secondary: #acb8cd;
+
+// Shadows
+$shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.18);
+$shadow-md: 0 8px 24px rgba(0, 0, 0, 0.22);
+
+// Transition
+$transition: all 0.3s ease;
+
+// Paddings
+$btn-padding: 9px 20px;
+$header-padding: 10px 120px;
+$header-padding-l: 10px 280px;
+$container-padding: 30px 120px;
+$container-padding-l: 30px 280px;
+
+// Font families
+$heading-font: "Playfair Display", sans-serif;
+$body-font: "Inter", sans-serif;
+
+// Font sizes
+$font-size-2xl: 3rem;
+$font-size-xl: 2rem;
+$font-size-md: 1.3rem;
+$font-size-sm: 0.9rem;
+$font-size-xs: 0.8rem;
+
+// Font weight
+$font-bold: 700;
+
+// Letter spacing
+$letter-space-sm: 0.5px;
+$letter-space-md: 1px;
+
+// Border radius
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-full: 50%;
+
+// Scroll offset
+$scroll-margin-top: 54px;

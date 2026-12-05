@@ -1,0 +1,64 @@
+@use "../base/variables" as *;
+
+.conditions {
+   position: relative;
+   margin-top: -40px;
+   width: 100%;
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 30px;
+   background-color: $bg-secondary;
+   padding: 60px 120px 25px 120px;
+   z-index: 1;
+
+   &__condition {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
+      &-title {
+         color: $text-primary;
+         font-family: $heading-font;
+         font-weight: $font-bold;
+         margin-bottom: 3px;
+         letter-spacing: $letter-space-sm;
+      }
+
+      &-desc {
+         color: $text-secondary-light;
+         font-size: $font-size-xs;
+         font-family: $body-font;
+         text-wrap: wrap;
+      }
+
+      svg {
+         width: 45px;
+         color: $primary-dark;
+         flex-shrink: 0;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding: 60px 280px 25px 280px;
+   }
+
+   @media (max-width: 1150px) {
+      margin-top: -80px;
+      padding-top: 100px;
+      grid-template-columns: repeat(2, 1fr);
+   }
+
+   @media (max-width: 900px) {
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      margin-top: -190px;
+      padding-top: 210px;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}

@@ -1,0 +1,124 @@
+@use '../base/variables' as *;
+
+.about {
+   display: flex;
+   align-items: center;
+   gap: 50px;
+   padding: 30px 120px;
+   background-color: $bg-secondary;
+   margin-bottom: 10px;
+   scroll-margin-top: $scroll-margin-top;
+
+   &__img {
+      border-radius: $radius-md;
+      width: 50%;
+
+      @media (max-width: 1150px) {
+         width: 100%;
+      }
+   }
+
+   &__badge {
+      color: $primary-dark;
+      font-family: $body-font;
+      font-weight: $font-bold;
+      font-size: $font-size-xs;
+      margin-bottom: 7px;
+      letter-spacing: $letter-space-md;
+   }
+
+   &__title {
+      font-size: $font-size-xl;
+      font-family: $heading-font;
+      font-weight: $font-bold;
+      letter-spacing: $letter-space-md;
+      margin-bottom: 10px;
+      color: $text-primary;
+   }
+
+   &__info {
+      font-family: $body-font;
+      font-size: $font-size-sm;
+      color: $text-secondary-dark;
+      margin-bottom: 20px;
+   }
+
+   &__conditions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 25px;
+
+      @media (max-width: 600px) {
+         grid-template-columns: repeat(2, 1fr);
+         gap: 15px;
+      }
+   }
+
+   &__condition {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      svg {
+         width: 30px;
+         color: $primary-dark;
+         flex-shrink: 0;
+      }
+
+      &-stat {
+         font-weight: $font-bold;
+         font-size: $font-size-md;
+         margin-bottom: -2px;
+         color: $text-primary;
+      }
+
+      &-name {
+         font-family: $body-font;
+         color: $text-secondary-light;
+         font-size: $font-size-xs;
+      }
+   }
+
+   &__btn {
+      color: $text-primary;
+      background-color: $primary;
+      padding: $btn-padding;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-family: $body-font;
+      font-size: $font-size-xs;
+      font-weight: $font-bold;
+      border-radius: $radius-sm;
+      transition: $transition;
+
+      svg {
+         width: 15px;
+      }
+
+      &:hover {
+         background-color: $primary-dark;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding: $container-padding-l;
+   }
+
+   @media (max-width: 1150px) {
+      flex-direction: column;
+   }
+
+   @media (max-width: 900px) {
+      gap: 24px;
+      padding-left: 24px;
+      padding-right: 24px;
+   }
+
+   @media (max-width: 600px) {
+      padding-left: 16px;
+      padding-right: 16px;
+   }
+}
