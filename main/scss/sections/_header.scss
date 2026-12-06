@@ -1,0 +1,117 @@
+@use "../base/variables" as *;
+
+.header {
+   position: sticky;
+   top: 0;
+   background-color: $bg-primary;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 100%;
+   padding: 10px $section-padding-x;
+   z-index: 1000;
+
+   &__logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+
+      span {
+         color: #8529FF;
+      }
+   }
+
+   &__links {
+      list-style-type: none;
+
+      li {
+         display: inline-block;
+
+         @media (max-width: 768px) {
+            display: block;
+            margin-bottom: 10px;
+         }
+      }
+
+      @media (max-width: 768px) {
+         display: none;
+      }
+   }
+
+   &__link {
+      padding: 10px 20px;
+      text-decoration: none;
+      color: #000000;
+      font-weight: 600;
+      font-size: .9rem;
+      border-radius: $radius-md;
+      transition: all 0.3s ease;
+
+      &:hover {
+         background-color: #8529FF;
+      }
+
+      @media (max-width: 768px) {
+         display: block;
+         width: 100%;
+         padding: 20px;
+         text-align: center;
+         background-color: #1F2937;
+      }
+   }
+
+   &__mobile-menu {
+      display: none;
+
+      summary {
+         @media (max-width: 768px) {
+            font-size: 1.8rem;
+            list-style-type: none;
+            color: #8529FF;
+         }
+      }
+
+      &-nav {
+         @media (max-width: 768px) {
+            position: absolute;
+            background-color: #ffffff;
+            right: 30px;
+            border-radius: $radius-md;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            z-index: 10;
+            padding: 5px 10px;
+         }
+      }
+
+      &-link {
+         display: block;
+         color: #000000;
+         text-decoration: none;
+         padding: 10px 20px;
+      }
+
+      @media (max-width: 768px) {
+         display: block;
+      }
+   }
+
+   @media (min-width: 1920px) {
+      padding-right: $section-padding-x-l;
+      padding-left: $section-padding-x-l;
+   }
+
+   @media (max-width: 1450px) {
+      padding: 10px $section-padding-x-s;
+   }
+
+   @media (max-width: 1024px) {
+      padding: 10px $section-padding-x-xs;
+   }
+
+   @media (max-width: 768px) {
+      position: sticky;
+      top: 0;
+      flex-direction: row;
+      gap: 15px;
+      padding: 10px $section-padding-x-xxs;
+   }
+}

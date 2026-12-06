@@ -1,0 +1,41 @@
+@use "./variables" as *;
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+   font-family: $font;
+   background-color: $bg-primary;
+}
+
+main {
+   padding: 50px $section-padding-x;
+
+   @media (min-width: 1920px) {
+      padding-right: $section-padding-x-l;
+      padding-left: $section-padding-x-l;
+   }
+
+   @media (max-width: 1450px) {
+      padding: 20px $section-padding-x-s;
+   }
+
+   @media (max-width: 1024px) {
+      padding: 20px $section-padding-x-xs;
+   }
+
+   @media (max-width: 890px) {
+      padding: 40px $section-padding-x-xs;
+   }
+
+   @media (max-width: 768px) {
+      padding: 40px $section-padding-x-xxs;
+   }
+}
