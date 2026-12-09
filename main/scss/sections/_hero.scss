@@ -1,12 +1,11 @@
 @use "../base/variables" as *;
+@use "../base/mixins" as *;
 
 .hero {
    max-width: 100%;
    height: $hero-height;
    margin-bottom: $section-margin-bottom-l;
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
+   @include flex(space-between, center);
 
    &__greeting {
       font-weight: $font-semi-bold;
@@ -19,15 +18,15 @@
          color: $primary;
       }
 
-      @media (max-width: 1450px) {
+      @include respond-max($bp-xxl) {
          font-size: $font-size-xl;
       }
 
-      @media (max-width: 1024px) {
+      @include respond-max($bp-lg) {
          font-size: $font-size-lg-plus;
       }
 
-      @media (max-width: 768px) {
+      @include respond-max($bp-sm) {
          font-size: $font-size-lg;
       }
    }
@@ -37,15 +36,15 @@
       margin-bottom: 20px;
       color: $text-secondary;
 
-      @media (max-width: 1450px) {
+      @include respond-max($bp-xxl) {
          width: 80%;
       }
 
-      @media (max-width: 890px) {
+      @include respond-max($bp-md) {
          width: 90%;
       }
 
-      @media (max-width: 643px) {
+      @include respond-max($bp-xs) {
          width: 100%;
       }
    }
@@ -66,15 +65,12 @@
       transition: $transition;
 
       &:hover {
-         transform: translate(0px, -5px);
-         box-shadow: 0 8px 24px $primary-dark2;
+         @include hover-lift($shadow: 0 8px 24px $primary-dark2);
       }
    }
 
    &__profile-links {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      @include flex(null, center, $gap: 10px);
    }
 
    &__profile-link {
@@ -90,16 +86,16 @@
    &__img {
       width: 40%;
 
-      @media (min-width: 1920px) {
+      @include respond-min($bp-xxxl) {
          width: 30%;
       }
 
-      @media (max-width: 643px) {
+      @include respond-max($bp-xs) {
          display: none;
       }
    }
 
-   @media (max-width: 768px) {
+   @include respond-max($bp-sm) {
       margin-bottom: 10px;
       height: auto;
       min-height: $hero-height;

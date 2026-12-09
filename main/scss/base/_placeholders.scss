@@ -1,0 +1,22 @@
+@use "../base/variables" as *;
+
+%section-title {
+   font-size: $font-size-md;
+   text-align: center;
+
+   span {
+      color: $primary;
+   }
+}
+
+%section-desc {
+   text-align: center;
+   color: $text-secondary;
+   margin-bottom: 15px;
+}
+
+%white-card {
+   background-color: #ffffff;
+   border-radius: $radius-l;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}

@@ -1,29 +1,28 @@
 @use "../base/variables" as *;
+@use "../base/mixins" as *;
 
 .footer {
    background-color: $bg-dark;
    padding: 0 $section-padding-x;
 
    &__top {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      @include auto-grid(220px, 1fr, 60px);
       grid-template-areas: "about links projects techs";
-      gap: 60px;
       border-bottom: 1px solid $primary;
       padding: 30px 0;
 
-      @media (max-width: 1450px) {
+      @include respond-max($bp-xxl) {
          grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       }
 
-      @media (max-width: 1250px) {
+      @include respond-max($bp-xl) {
          grid-template-columns: repeat(2, minmax(0, 1fr));
          grid-template-areas: 
             "about links"
             "projects techs";
       }
 
-      @media (max-width: 643px) {
+      @include respond-max($bp-xs) {
          grid-template-columns: repeat(2, minmax(0, 1fr));
          grid-template-areas: 
             "about about"
@@ -54,9 +53,7 @@
       }
 
       &-profile-links {
-         display: flex;
-         align-items: center;
-         gap: 10px;
+         @include flex(null, center, $gap: 10px);
       }
    }
 
@@ -72,19 +69,14 @@
       grid-area: techs;
    }
 
-   &__tech-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, 50px);
-      gap: 10px;
+   &__tech-grid { 
+      @include auto-grid(50px, 50px, 10px); 
    }
 
    &__tech-card {
       height: 50px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      @include flex(center, center, $gap: 10px);
       padding: 0px 25px;
-      gap: 10px;
       background-color: #28194D;
       border: 1px solid #3D2B65;
       border-radius: $radius-full;
@@ -96,8 +88,7 @@
       }
 
       &:hover {
-         transform: translate(0px, -5px);
-         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+         @include hover-lift;
       }
    }
 
@@ -112,9 +103,7 @@
    }
 
    &__main {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      @include flex(space-between, center);
       padding: 30px 0;
    }
 
@@ -138,17 +127,6 @@
          background-color: $primary-hover;
       }
    }
-   
-   @media (min-width: 1920px) {
-      padding-right: $section-padding-x-l;
-      padding-left: $section-padding-x-l;
-   }
 
-   @media (max-width: 1450px) {
-      padding: 0 $section-padding-x-s;
-   }
-
-   @media (max-width: 890px) {
-      padding: 0 $section-padding-x-xs;
-   }
+   @include container-padding(0, 0);
 }

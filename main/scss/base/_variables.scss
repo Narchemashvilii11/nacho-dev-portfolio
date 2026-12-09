@@ -1,3 +1,5 @@
+@use "./functions" as *;
+
 // Colors
 $primary: #8529FF;
 $primary-hover: #6d22cf;
@@ -34,18 +36,18 @@ $radius-full: 50%;
 $font: 'Poppins', sans-serif;
 
 // Font sizes
-$font-size-normal: 1rem;
-$font-size-xxxxs: 0.6rem;
-$font-size-xxxs: 0.7rem;
-$font-size-xxs: 0.75rem;
-$font-size-xxs-plus: 0.8rem;
-$font-size-xs: 0.9rem;
-$font-size-sm: 1.2rem;
-$font-size-md: 1.5rem;
-$font-size-lg: 1.8rem;
-$font-size-lg-plus: 2rem;
-$font-size-xl: 2.5rem;
-$font-size-2xl: 3rem;
+$font-size-normal: rem(16px);
+$font-size-xxxxs: rem(9.6px);
+$font-size-xxxs: rem(11.2px);
+$font-size-xxs: rem(12px);
+$font-size-xxs-plus: rem(12.8px);
+$font-size-xs: rem(14.4px);
+$font-size-sm: rem(19.2px);
+$font-size-md: rem(24px);
+$font-size-lg: rem(28.8px);
+$font-size-lg-plus: rem(32px);
+$font-size-xl: rem(40px);
+$font-size-2xl: rem(48px);
 
 // Font weights 
 $font-semi-bold: 600;
@@ -63,3 +65,13 @@ $scroll-margin-top: 60px;
 // Section Margin Bottom
 $section-margin-bottom: 30px;
 $section-margin-bottom-l: 70px;
+
+// Breakpoints
+$bp-xxxl: 1920px;
+$bp-xxl: 1450px;
+$bp-xl: 1250px;
+$bp-lg: 1024px;
+$bp-md: 890px;
+$bp-sm: 768px;
+$bp-xs: 643px;
+$bp-xxs: 380px;

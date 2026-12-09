@@ -1,40 +1,28 @@
 @use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "../base/placeholders" as *;
 
 .skills {
    scroll-margin-top: $scroll-margin-top;
    margin-bottom: $section-margin-bottom;
 
    &__title {
-      font-size: $font-size-md;
-      text-align: center;
-
-      span {
-         color: $primary;
-      }
+      @extend %section-title;
    }
 
    &__desc {
-      text-align: center;
-      color: $text-secondary;
-      margin-bottom: 15px;
+      @extend %section-desc;
    }
 
    &__grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 20px;
+      @include auto-grid(170px, 1fr, 20px);
    }
 
    &__card {
       height: 50px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      @include flex(center, center, $gap: 10px);
       padding: 0 40px;
-      gap: 10px;
-      background-color: #ffffff;
-      border-radius: $radius-l;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      @extend %white-card;
       transition: $transition;
 
       img {
@@ -49,8 +37,7 @@
       }
 
       &:hover {
-         transform: translate(0px, -5px);
-         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+         @include hover-lift;
       }
    }
 }

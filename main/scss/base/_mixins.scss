@@ -1,0 +1,61 @@
+@use "./variables" as *;
+
+@mixin flex($justify-content, $align-items, $dir: row, $gap: 0) {
+   display: flex;
+   flex-direction: $dir;
+   justify-content: $justify-content;
+   align-items: $align-items;
+   gap: $gap;
+}
+
+@mixin grid($columns, $gap: 0) {
+   display: grid;
+   grid-template-columns: $columns;
+   gap: $gap;
+}
+
+@mixin auto-grid($col-width-min, $col-width-max, $gap) {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax($col-width-min, $col-width-max));
+   gap: $gap; 
+}
+
+@mixin hover-lift($transform: translate(0px, -5px), $shadow: 0 8px 25px rgba(0, 0, 0, 0.25)) {
+   transform: $transform;
+   box-shadow: $shadow;
+}
+
+@mixin respond-max($width) {
+   @media screen and (max-width: $width) {
+      @content;
+   }
+}
+
+@mixin respond-min($width) {
+   @media screen and (min-width: $width) {
+      @content;
+   }
+}
+
+@mixin container-padding($padding-y-l, $padding-y-s) {
+   @include respond-min($bp-xxxl) {
+      padding-right: $section-padding-x-l;
+      padding-left: $section-padding-x-l;
+   }
+
+   @include respond-max($bp-xxl) {
+      padding: $padding-y-l $section-padding-x-s;
+   }
+
+   @include respond-max($bp-lg) {
+      padding: $padding-y-l $section-padding-x-xs;
+   }
+
+   @include respond-max($bp-md) {
+      padding: $padding-y-s $section-padding-x-xs;
+   }
+
+   @include respond-max($bp-sm) {
+      padding: $padding-y-s $section-padding-x-xxs;
+   }
+}

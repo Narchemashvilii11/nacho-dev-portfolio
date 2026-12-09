@@ -1,12 +1,11 @@
 @use "../base/variables" as *;
+@use "../base/mixins" as *;
 
 .header {
    position: sticky;
    top: 0;
    background-color: $bg-primary;
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
+   @include flex(space-between, center);
    width: 100%;
    padding: 10px $section-padding-x;
    z-index: 1000;
@@ -26,13 +25,13 @@
       li {
          display: inline-block;
 
-         @media (max-width: 768px) {
+         @include respond-max($bp-sm) {
             display: block;
             margin-bottom: 10px;
          }
       }
 
-      @media (max-width: 768px) {
+      @include respond-max($bp-sm) {
          display: none;
       }
    }
@@ -50,7 +49,7 @@
          background-color: #8529FF;
       }
 
-      @media (max-width: 768px) {
+      @include respond-max($bp-sm) {
          display: block;
          width: 100%;
          padding: 20px;
@@ -63,7 +62,7 @@
       display: none;
 
       summary {
-         @media (max-width: 768px) {
+         @include respond-max($bp-sm) {
             font-size: 1.8rem;
             list-style-type: none;
             color: #8529FF;
@@ -71,7 +70,7 @@
       }
 
       &-nav {
-         @media (max-width: 768px) {
+         @include respond-max($bp-sm) {
             position: absolute;
             background-color: #ffffff;
             right: 30px;
@@ -89,29 +88,10 @@
          padding: 10px 20px;
       }
 
-      @media (max-width: 768px) {
+      @include respond-max($bp-sm) {
          display: block;
       }
    }
 
-   @media (min-width: 1920px) {
-      padding-right: $section-padding-x-l;
-      padding-left: $section-padding-x-l;
-   }
-
-   @media (max-width: 1450px) {
-      padding: 10px $section-padding-x-s;
-   }
-
-   @media (max-width: 1024px) {
-      padding: 10px $section-padding-x-xs;
-   }
-
-   @media (max-width: 768px) {
-      position: sticky;
-      top: 0;
-      flex-direction: row;
-      gap: 15px;
-      padding: 10px $section-padding-x-xxs;
-   }
+   @include container-padding(10px, 10px);
 }

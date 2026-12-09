@@ -1,23 +1,20 @@
 @use "../base/variables" as *;
+@use "../base/mixins" as *;
+@use "../base/placeholders" as *;
 
 .about {
    scroll-margin-top: $scroll-margin-top;
-   display: grid;
-   grid-template-columns: 1fr 300px;
-   background-color: #ffffff;
+   @include grid(1fr 300px);
+   @extend %white-card;
    padding: 20px 0;
-   border-radius: $radius-l;
-   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
    margin-bottom: $section-margin-bottom;
 
    &__main {
-      display: flex;
-      align-items: center;
-      gap: 25px;
+      @include flex(null, center, $gap: 25px);
       border-right: 2px solid $border-color;
       padding: 0 40px;
 
-      @media (max-width: 890px) {
+      @include respond-max($bp-md) {
          border-right: none;
          border-bottom: 2px solid $border-color;
          padding: 20px 40px;
@@ -30,7 +27,7 @@
       object-fit: cover;
       border-radius: $radius-md;
 
-      @media (max-width: 1250px) {
+      @include respond-max($bp-xl) {
          display: none;
       }
    }
@@ -48,15 +45,10 @@
 
    &__aside {
       padding: 0 40px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 20px;
+      @include flex(center, null, column, 20px);
 
       &-paragraph {
-         display: flex;
-         align-items: center;
-         gap: 10px;
+         @include flex(null, center, $gap: 10px);
          font-weight: $font-semi-bold;
 
          svg {
@@ -65,12 +57,12 @@
          }
       }
 
-      @media (max-width: 890px) {
+      @include respond-max($bp-md) {
          padding: 20px 40px;
       }
    }
 
-   @media (max-width: 890px) {
+   @include respond-max($bp-md) {
       grid-template-columns: 1fr;
    }
 }
