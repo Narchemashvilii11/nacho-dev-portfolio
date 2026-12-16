@@ -1,0 +1,32 @@
+@use './variables' as *;
+
+@mixin flex($justify: center, $align: center, $gap: 0) {
+   display: flex;
+   justify-content: $justify;
+   align-items: $align;
+   gap: $gap;
+}
+
+@mixin grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+   gap: $container-gap-lg;
+}
+
+@mixin container-width($padding) {
+   max-width: $container-max-width;
+   margin: 0 auto;
+   padding: $padding;
+}
+
+@mixin respond-min($bp) {
+   @media screen and (min-width: $bp) {
+      @content;
+   }
+}
+
+@mixin respond-max($bp) {
+   @media screen and (max-width: $bp) {
+      @content;
+   }
+}

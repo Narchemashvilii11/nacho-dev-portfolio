@@ -1,0 +1,96 @@
+@use './variables' as *;
+@use './mixins' as *;
+
+%logo-base {
+   @include flex($gap: $container-gap);
+   color: $text-primary;
+   font-size: $font-size-xl;
+   font-weight: $font-bold;
+}
+
+%link-base {
+   font-size: $font-size-xs;
+   color: $text-primary;
+   padding: $btn-padding;
+   border-radius: $radius-sm;
+   transition: $transition;
+}
+
+%btn-base {
+   @include flex($gap: $container-gap-sm);
+   font-size: $font-size-xs;
+   color: $text-primary;
+   padding: $btn-padding;
+   border-radius: $radius-sm;
+   text-wrap: nowrap;
+   cursor: pointer;
+   transition: $transition;
+}
+
+%transparent-btn-hover {
+   border: 2px solid $primary;
+   background-color: rgba($primary, 0.08);
+}
+
+%section-header {
+   @include flex(flex-start, $gap: $container-gap-md);
+   margin-bottom: $section-header-margin;
+
+   svg {
+      color: $primary;
+   }
+}
+
+%section-title {
+   color: $text-primary;
+   font-size: $font-size-xl;
+}
+
+%card-base {
+   background-color: $bg-secondary;
+   padding: $card-padding; 
+   border-radius: $radius-md;
+   border: 1px solid transparent;
+   background:
+      linear-gradient($bg-secondary, $bg-secondary) padding-box,
+      linear-gradient(135deg, $primary, $border-color, $primary-dark) border-box;
+   box-shadow: $shadow-md;
+   transition: $transition;
+
+   &:hover {
+      box-shadow: $shadow-glow;
+      transform: translateY(-5px);
+   }
+}
+
+%card-title {
+   color: $text-primary;
+   font-size: $font-size-lg;
+   margin-bottom: 10px;
+}
+
+%card-desc {
+   color: $text-muted;
+   font-size: $font-size-xs;
+   max-width: 265px;
+   line-height: 1.6
+}
+
+%create-acc-btn {
+   @extend %btn-base;
+   display: inline-flex;
+   border: none;
+   background-color: $primary;
+
+   svg {
+      color: $text-primary;
+   }
+
+   &:hover {
+      background-color: $primary-dark;
+   }
+
+   @include respond-max(780px) {
+      font-size: $font-size-xs;
+   }
+}

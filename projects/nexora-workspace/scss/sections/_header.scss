@@ -1,0 +1,42 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+@use '../base/placeholders' as *;
+
+.header {
+   top: 0;
+   position: sticky;
+   z-index: 1000;
+   @include container-width($header-padding);
+   @include flex(space-between);
+   background-color: $bg-primary;
+
+   &__logo {
+      @extend %logo-base;
+   }
+
+   &__nav {
+      @include respond-max(860px) {
+         display: none;
+      }
+   }
+
+   &__nav-link {
+      @extend %link-base;
+      &:hover {
+         background-color: $primary;
+      }
+   }
+
+   &__link {
+      @extend %btn-base;
+      border: 2px solid $border-primary;
+
+      &:hover {
+         @extend %transparent-btn-hover;
+      }
+   }
+
+   @include respond-max(1024px) {
+      padding: $header-padding-md;
+   }
+}

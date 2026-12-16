@@ -1,0 +1,46 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+@use '../base/placeholders' as *;
+
+.features {
+   @include container-width($container-padding);
+   scroll-margin: $scroll-margin;
+
+   &__header {
+      @extend %section-header;
+   }
+
+   &__title {
+     @extend %section-title;
+   }
+
+   &__grid {
+      @include grid;
+
+      @include respond-max(350px) {
+         grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
+      }
+   }
+
+   &__feature {
+      @extend %card-base;
+
+      svg {
+         color: $primary;
+         width: 40px;
+         margin-bottom: 10px;
+      }
+
+      &-title {
+         @extend %card-title;
+      }
+
+      &-desc {
+         @extend %card-desc;
+      }
+   }
+
+   @include respond-max(1024px) {
+      padding: $container-padding-md;
+   }
+}

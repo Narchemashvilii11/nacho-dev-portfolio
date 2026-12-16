@@ -1,0 +1,92 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+@use '../base/placeholders' as *;
+
+.hero {
+   @include container-width($container-padding);
+   @include flex(space-between);
+   min-height: 30vh;
+   height: auto;
+
+   &__title {
+      color: $text-primary;
+      font-size: $font-size-3xl;
+      max-width: 500px;
+      margin-bottom: 15px;
+
+      span {
+         color: $primary;
+      }
+
+      @include respond-max(780px) {
+         font-size: $font-size-2xl;
+         text-align: center;
+         max-width: 800px;
+      }
+   }
+
+   &__desc {
+      color: $text-muted;
+      max-width: 355px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+
+      @include respond-max(780px) {
+         font-size: $font-size-xs;
+         text-align: center;
+         max-width: 320px;
+         margin: 0 auto 20px auto;
+      }
+   }
+
+   &__btns {
+      @include flex(flex-start, $gap: $container-gap-md);
+
+      @include respond-max(780px) {
+         justify-content: center;
+      }
+
+      @include respond-max(380px) {
+         flex-direction: column;
+      }
+   }
+
+   &__acc-btn {
+      @extend %create-acc-btn;
+   }
+
+   &__more-btn {
+      @extend %btn-base;
+      border: 2px solid $border-primary;
+
+      &:hover {
+         @extend %transparent-btn-hover;
+      }
+
+      @include respond-max(780px) {
+         font-size: $font-size-xs;
+      }
+
+      @include respond-max(380px) {
+         width: 183px;
+      }
+   }
+
+   &__img {
+      width: 35%;
+
+      @include respond-max(780px) {
+         display: none;
+      }
+   }
+
+   @include respond-max(1024px) {
+      padding: $container-padding-md;
+   }
+
+   @include respond-max(780px) {
+      justify-content: center;
+      align-items: flex-start;
+      padding: $container-padding-sm;
+   }
+}

@@ -1,0 +1,48 @@
+@use '../base/variables' as *;
+@use '../base/mixins' as *;
+@use '../base/placeholders' as *;
+
+.cta {
+   @include container-width($container-padding);
+   scroll-margin: $scroll-margin;
+   
+   &__inner {
+      padding: 30px 40px;
+      background-image: url(../../images/cta-bg1.png);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      border: 1px solid $border-color;
+      border-radius: $radius-md;
+   }
+
+   &__title {
+      color: $white;
+      font-size: $font-size-2xl;
+      margin-bottom: 10px;
+
+      @include respond-max(780px) {
+         font-size: $font-size-xl;
+      }
+   }
+
+   &__desc {
+      color: $text-muted;
+      font-size: $font-size-xs;
+      margin-bottom: 20px;
+   }
+
+   &__btn {
+      @extend %create-acc-btn;
+
+      @include respond-max(320px) {
+         span {
+            display: none;
+         }
+      }
+   }
+
+   @include respond-max(1024px) {
+      padding: $container-padding-md;
+   }
+}
