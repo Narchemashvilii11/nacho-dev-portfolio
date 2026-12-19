@@ -59,6 +59,11 @@
 
    &__quick-links {
       grid-area: links;
+      margin-left: 35px;
+
+      @include respond-max($bp-xl) {
+         margin-left: 0;
+      }
    }
 
    &__projects {
