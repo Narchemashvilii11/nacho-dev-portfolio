@@ -1,19 +1,21 @@
 @use "./functions" as *;
 
 // Colors
-$primary: #8529FF;
-$primary-hover: #6d22cf;
-$primary-blue: #5F0FEA;
-$primary-dark1: #7118f540; 
-$primary-dark2: #7118f559;
+$primary: var(--primary);
+$primary-hover: var(--primary-hover);
+$primary-blue: var(--primary-blue);
+$primary-dark1: var(--primary-dark1); 
+$primary-dark2: var(--primary-dark2);
 
 // Background Colors
-$bg-primary: #F3F0FD;
-$bg-secondary: #F3E8FF;
-$bg-dark: #1B103B;
+$bg-primary: var(--bg-primary);
+$bg-secondary: var(--bg-secondary);
+$bg-dark: var(--bg-dark);
+$bg-card: var(--bg-card);
 
 // Text colors
-$text-secondary: #43454c;
+$text-primary: var(--text-primary);
+$text-secondary: var(--text-secondary);
 $text-secondary-light: #E5DEFF;
 
 // Paddings
@@ -24,8 +26,8 @@ $section-padding-x-xs: 50px;
 $section-padding-x-xxs: 30px;
 
 // Border Colors
-$border-color: #E1DDF6;
-$border-color-secondary: #C4B5FD;
+$border-color: var(--border-color);
+$border-color-secondary: var(--border-color-secondary);
 
 // Border Radiuses 
 $radius-md: 10px;

@@ -16,7 +16,8 @@
 }
 
 %white-card {
-   background-color: #ffffff;
+   background-color: $bg-card;
    border-radius: $radius-l;
    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+   transition: $transition;
 }
