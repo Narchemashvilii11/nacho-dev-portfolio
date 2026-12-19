@@ -1,0 +1,43 @@
+@use '../abstracts' as a;
+
+body {
+  font-family: a.$font-main;
+  font-size: a.$fs-base;
+  line-height: 1.6;
+  color: a.$color-text;
+  background: a.$color-bg;
+}
+
+.container {
+  max-width: a.$container-max;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+// სექციის საერთო სათაური (გამოიყენება სერვისებსა და ფასებში)
+.section-head {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 44px;
+
+  &__tag {
+    display: inline-block;
+    background: rgba(a.$color-primary, 0.1);
+    color: a.$color-primary;
+    padding: 4px 14px;
+    border-radius: a.$radius-full;
+    font-size: a.$fs-sm;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  &__title {
+    font-size: 2rem;
+    color: a.$color-dark;
+    margin-bottom: 10px;
+  }
+
+  &__desc {
+    color: a.$color-muted;
+  }
+}

@@ -1,0 +1,49 @@
+// ==========================================
+// components/_cards.scss — გაკვეთილი 28 (ეტაპი I)
+// აქ გავსტილავთ .services სექციას და .card ბარათებს
+// ==========================================
+@use '../abstracts' as a;
+
+.services {
+   padding: 72px 0;
+
+   &__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+
+      @include a.respond(tablet) {
+         grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include a.respond(mobile) {
+         grid-template-columns: 1fr;
+      }
+   }
+}
+
+.card {
+   @extend %card-base;
+   transition: transform a.$transition-fast, border-color a.$transition-fast;
+
+   &:hover {
+      transform: translateY(-6px);
+      border-color: a.$color-primary;
+   }
+
+   &__icon {
+      font-size: 2rem;                
+      margin-bottom: 14px;
+   }
+
+   &__title {
+      font-size: a.$fs-lg;
+      color: a.$color-dark;
+      margin-bottom: 10px;
+   }
+
+   &__text {
+      color: a.$color-muted;
+      font-size: 0.95rem;
+   }
+}

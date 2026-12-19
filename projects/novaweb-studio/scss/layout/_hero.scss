@@ -1,0 +1,142 @@
+@use '../abstracts' as a;
+
+.hero {
+  background: linear-gradient(135deg, a.$color-dark 0%, #1e1b4b 60%, a.$color-dark 100%);
+  color: #ffffff;
+  padding: 80px 0;
+
+  @include a.respond(tablet) {
+    padding: 60px 0;
+  }
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+
+    @include a.respond(mobile) {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  &__badge {
+    display: inline-block;
+    background: rgba(a.$color-accent, 0.15);
+    color: a.$color-accent;
+    border: 1px solid rgba(a.$color-accent, 0.35);
+    padding: 6px 14px;
+    border-radius: a.$radius-full;
+    font-size: a.$fs-sm;
+    font-weight: 700;
+    margin-bottom: 18px;
+  }
+
+  &__title {
+    font-size: a.$fs-xl;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 18px;
+
+    span {
+      color: a.$color-accent;
+    }
+
+    @include a.respond(mobile) {
+      font-size: 2rem;
+    }
+  }
+
+  &__desc {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    max-width: 540px;
+    margin-bottom: 28px;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 36px;
+  }
+
+  &__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(#ffffff, 0.15);
+  }
+
+  &__stat {
+    strong {
+      display: block;
+      font-size: 1.4rem;
+      color: #ffffff;
+    }
+
+    span {
+      font-size: a.$fs-sm;
+      color: #94a3b8;
+    }
+  }
+
+  &__card {
+    background: rgba(#ffffff, 0.08);
+    border: 1px solid rgba(#ffffff, 0.18);
+    border-radius: a.$radius-md;
+    padding: 22px;
+    transition: transform a.$transition-fast;
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+  }
+
+  &__card-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(#ffffff, 0.12);
+
+    small {
+      margin-left: auto;
+      color: #94a3b8;
+    }
+
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+
+      &--red    { background: #ef4444; }
+      &--yellow { background: #f59e0b; }
+      &--green  { background: #10b981; }
+    }
+  }
+
+  &__code {
+    font-family: Consolas, monospace;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #e2e8f0;
+    margin-bottom: 16px;
+  }
+
+  &__card-footer {
+    @include a.flex-between;
+    font-size: a.$fs-sm;
+    color: #94a3b8;
+    padding-top: 12px;
+    border-top: 1px solid rgba(#ffffff, 0.12);
+
+    .status-pill {
+      color: a.$color-success;
+      font-weight: 700;
+    }
+  }
+}

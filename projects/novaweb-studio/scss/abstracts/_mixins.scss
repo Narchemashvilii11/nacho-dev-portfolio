@@ -1,0 +1,31 @@
+@use 'sass:color';
+@use 'variables' as v;
+
+// 1. ელემენტების გასწორება
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+// 2. რესპონსიული მედია-მოთხოვნა (@content)
+@mixin respond($bp) {
+  @if $bp == mobile {
+    @media (max-width: v.$bp-mobile) { @content; }
+  } @else if $bp == tablet {
+    @media (max-width: v.$bp-tablet) { @content; }
+  }
+}
+
+// 3. ღილაკის ფერის გენერატორი
+@mixin button-variant($bg, $text) {
+  background: $bg;
+  color: $text;
+  border: 2px solid $bg;
+
+  &:hover {
+    background: color.scale($bg, $lightness: -10%);
+    border-color: color.scale($bg, $lightness: -10%);
+    transform: translateY(-2px);
+  }
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaWeb Studio — ვებ-დეველოპმენტი და UI/UX დიზაინი</title>
+  <!-- გაკვეთილი 29-ში აქ შევცვლით css/main.min.css-ით -->
+  <link rel="stylesheet" href="css/main.min.css">
+</head>
+<body>
+
+  <!-- ======================================================= -->
+  <!-- 1. HEADER (დასრულებულია დღე 10-ში)                      -->
+  <!-- ======================================================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Nova<span>Web</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="burger" aria-label="მენიუს გახსნა">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">მთავარი</a></li>
+          <li><a href="#services" class="nav__link">სერვისები</a></li>
+          <li><a href="#pricing" class="nav__link">ფასები</a></li>
+          <li><a href="#contact" class="btn btn--primary">კონტაქტი</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================= -->
+    <!-- 2. HERO ბანერი (დასრულებულია დღე 10-ში)                 -->
+    <!-- ======================================================= -->
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__badge">✦ ვებ-დეველოპმენტი და UI/UX დიზაინი</span>
+          <h1 class="hero__title">
+            ვქმნით <span>თანამედროვე</span> და სწრაფ ვებ-საიტებს
+          </h1>
+          <p class="hero__desc">
+            სუფთა კოდი, მოქნილი დიზაინ-სისტემა და 100%-ით რესპონსიული ინტერფეისი — აწყობილი პროფესიული SCSS 7-1 სტრუქტურითა და Production მინიფიკაციით.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#pricing" class="btn btn--primary">ფასების ნახვა</a>
+            <a href="#services" class="btn btn--outline">სერვისები</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong>120+</strong>
+              <span>დასრულებული პროექტი</span>
+            </div>
+            <div class="hero__stat">
+              <strong>98%</strong>
+              <span>კმაყოფილი კლიენტი</span>
+            </div>
+            <div class="hero__stat">
+              <strong>24/7</strong>
+              <span>მხარდაჭერა</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__card">
+            <div class="hero__card-top">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <small>scss/main.scss</small>
+            </div>
+            <pre class="hero__code"><code>@use 'base/reset';
+@use 'components/buttons';
+@use 'components/cards';
+@use 'layout/header';
+@use 'layout/hero';
+@use 'layout/pricing';
+@use 'layout/footer';</code></pre>
+            <div class="hero__card-footer">
+              <span class="status-pill">● Production Ready</span>
+              <span>main.min.css</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- 3. სერვისების ბარათები — გაკვეთილი 28 (ეტაპი I)         -->
+    <!-- ======================================================= -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__tag">რას ვაკეთებთ</span>
+          <h2 class="section-head__title">ჩვენი მთავარი სერვისები</h2>
+          <p class="section-head__desc">ყველა პროექტი იწყება სუფთა არქიტექტურითა და მომხმარებელზე მორგებული დიზაინით.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="card">
+            <div class="card__icon">🎨</div>
+            <h3 class="card__title">UI/UX დიზაინი</h3>
+            <p class="card__text">თანამედროვე მაკეტები, ფერების ჰარმონიული სისტემა და მარტივი ნავიგაცია ყველა ეკრანისთვის.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">💻</div>
+            <h3 class="card__title">SCSS &amp; Frontend</h3>
+            <p class="card__text">7-1 არქიტექტურით დაწერილი სუფთა კოდი, რომელიც ადვილად იცვლება და იტვირთება წამებში.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">🚀</div>
+            <h3 class="card__title">ოპტიმიზაცია</h3>
+            <p class="card__text">მინიფიცირებული ფაილები, მობილური ადაპტაცია და მაღალი სიჩქარე ყველა ბრაუზერში.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!-- 4. ფასების სექცია — გაკვეთილი 28 (ეტაპი II & III)       -->
+    <!-- ======================================================= -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-head__tag">გამჭვირვალე ტარიფები</span>
+          <h2 class="section-head__title">აირჩიე შენი პაკეტი</h2>
+          <p class="section-head__desc">დაიწყე მარტივი ლენდინგით ან შეუკვეთე სრული კორპორატიული საიტი.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="price-card">
+            <h3 class="price-card__name">Start</h3>
+            <div class="price-card__price">290₾ <span>/ პროექტი</span></div>
+            <ul class="price-card__list">
+              <li>✅ 1-გვერდიანი ლენდინგი</li>
+              <li>✅ მობილური რესპონსივი</li>
+              <li>✅ მინიფიცირებული CSS</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary">არჩევა</a>
+          </article>
+
+          <article class="price-card price-card--featured">
+            <span class="price-card__badge">პოპულარული</span>
+            <h3 class="price-card__name">Pro</h3>
+            <div class="price-card__price">590₾ <span>/ პროექტი</span></div>
+            <ul class="price-card__list">
+              <li>✅ 5-გვერდიანი საიტი</li>
+              <li>✅ სრული 7-1 SCSS სისტემა</li>
+              <li>✅ SEO &amp; სიჩქარის ტესტი</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">არჩევა</a>
+          </article>
+
+          <article class="price-card">
+            <h3 class="price-card__name">Studio</h3>
+            <div class="price-card__price">990₾ <span>/ პროექტი</span></div>
+            <ul class="price-card__list">
+              <li>✅ შეუზღუდავი სექციები</li>
+              <li>✅ ინდივიდუალური UI Kit</li>
+              <li>✅ 24/7 მხარდაჭერა</li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary">არჩევა</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================= -->
+  <!-- 5. FOOTER — გაკვეთილი 28 (ეტაპი II)                     -->
+  <!-- ======================================================= -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--light">Nova<span>Web</span></a>
+          <p class="footer__text">ვქმნით სწრაფ, მოქნილ და ვიზუალურად გამართულ ვებგვერდებს თანამედროვე SCSS არქიტექტურით.</p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">ნავიგაცია</h4>
+          <ul class="footer__links">
+            <li><a href="#hero">მთავარი</a></li>
+            <li><a href="#services">სერვისები</a></li>
+            <li><a href="#pricing">ფასები</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">კონტაქტი</h4>
+          <ul class="footer__links">
+            <li>📍 თბილისი, საქართველო</li>
+            <li>📧 hello@novaweb.ge</li>
+            <li>📞 +995 555 12 34 56</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 NovaWeb Studio — მოდული 06.1.1.2 (დღე 11: SCSS ფინალური პროექტი)</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

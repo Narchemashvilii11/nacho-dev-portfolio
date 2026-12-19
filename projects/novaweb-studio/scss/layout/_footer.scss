@@ -1,0 +1,59 @@
+// ==========================================
+// layout/_footer.scss — გაკვეთილი 28 (ეტაპი II)
+// აქ გავსტილავთ .footer სექციას (3 სვეტი + ქვედა ზოლი)
+// ==========================================
+@use '../abstracts' as a;
+
+.footer {
+   background: a.$color-dark;
+   color: #cbd5e1;
+   padding: 56px 0 24px;
+
+   &__grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+
+      @include a.respond(mobile) {
+         grid-template-columns: 1fr;
+      }
+   }
+
+   &__text {
+      margin-top: 12px;
+      font-size: 0.92rem;
+      color: #94a3b8;
+      max-width: 340px;
+   }
+
+   &__heading {
+      color: #ffffff;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+   }
+
+   &__links {
+      li {
+         margin-bottom: 8px;
+         font-size: 0.94rem;
+      }
+
+      a {
+         color: #cbd5e1;
+         transition: color a.$transition-fast;
+
+         &:hover {
+            color: a.$color-accent;
+         }
+      }
+   }
+
+   &__bottom {
+      border-top: 1px solid rgba(#ffffff, 0.12);
+      padding-top: 20px;
+      text-align: center;
+      font-size: a.$fs-sm;
+      color: #94a3b8;
+   }
+}

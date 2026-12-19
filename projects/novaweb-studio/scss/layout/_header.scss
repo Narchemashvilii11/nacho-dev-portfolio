@@ -1,0 +1,105 @@
+@use '../abstracts' as a;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: a.$color-surface;
+  border-bottom: 1px solid a.$color-border;
+  padding: 0 20px;
+
+  &__inner {
+    @include a.flex-between;
+    padding: 14px 0;
+  }
+}
+
+.logo {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: a.$color-dark;
+
+  span {
+    color: a.$color-primary;
+  }
+
+  &--light {
+    color: #ffffff;
+  }
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 6px;
+
+  span {
+    width: 24px;
+    height: 2.5px;
+    background: a.$color-dark;
+    border-radius: 4px;
+  }
+}
+
+.nav {
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  &__link {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: a.$color-muted;
+    transition: color a.$transition-fast;
+
+    &:hover {
+      color: a.$color-primary;
+    }
+  }
+}
+
+@include a.respond(tablet) {
+  .header {
+    padding: 0 20px;
+  }
+}
+
+@include a.respond(mobile) {
+  .header {
+    padding: 0 20px;
+  }
+  
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: a.$color-surface;
+    border-bottom: 1px solid a.$color-border;
+    padding: 20px;
+    box-shadow: a.$shadow-card;
+
+    &__list {
+      flex-direction: column;
+      gap: 14px;
+      text-align: center;
+    }
+  }
+
+  .nav-toggle:checked ~ .nav {
+    display: block;
+  }
+}

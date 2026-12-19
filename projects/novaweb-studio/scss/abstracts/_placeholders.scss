@@ -1,0 +1,9 @@
+@use 'variables' as v;
+
+%card-base {
+   background: v.$color-surface;
+   padding: 28px;
+   border-radius: v.$radius-md;
+   border: 1px solid v.$color-border;
+   box-shadow: v.$shadow-card;
+}

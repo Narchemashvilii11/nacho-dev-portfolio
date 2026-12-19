@@ -1,0 +1,30 @@
+// 1. ფერების პალიტრა (NovaWeb Design System)
+$color-primary:      #047857;
+$color-primary-dark: #065f46;
+$color-accent:       #fbbf24;
+$color-success:      #10b981;
+$color-bg:           #f1f5f9;
+$color-surface:      #ffffff;
+$color-dark:         #0b1120;
+$color-text:         #1e293b;
+$color-muted:        #64748b;
+$color-border:       #e2e8f0;
+
+// 2. ტიპოგრაფია
+$font-main: 'Segoe UI', Arial, sans-serif;
+$fs-sm:     0.875rem;
+$fs-base:   1rem;
+$fs-lg:     1.25rem;
+$fs-xl:     2.75rem;
+
+// 3. ზომები, კუთხეები, ჩრდილები და ანიმაცია
+$container-max:   1140px;
+$radius-sm:       8px;
+$radius-md:       14px;
+$radius-full:     999px;
+$shadow-card:     0 10px 28px rgba(#0f172a, 0.08);
+$transition-fast: 0.25s ease;
+
+// 4. Breakpoints (რესპონსივის წერტილები)
+$bp-mobile: 768px;
+$bp-tablet: 1024px;

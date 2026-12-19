@@ -1,0 +1,94 @@
+// ==========================================
+// layout/_pricing.scss — გაკვეთილი 28 (ეტაპი II & III)
+// აქ გავსტილავთ .pricing სექციას და .price-card ბარათებს
+// ==========================================
+@use '../abstracts' as a;
+
+.pricing {
+   padding: 72px 0;
+   background: #f1f5f9;
+
+   &__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+
+      @include a.respond(tablet) {
+         grid-template-columns: repeat(2, 1fr);
+      }
+
+      @include a.respond(mobile) {
+         grid-template-columns: 1fr;
+      }
+   }
+}
+
+.price-card {
+   @extend %card-base;
+   display: flex;
+   flex-direction: column;
+   transition: transform a.$transition-fast, border-color a.$transition-fast; 
+
+   &:hover {
+      transform: translateY(-6px);
+   }
+
+   &--featured {
+      border: 2px solid a.$color-primary;
+      transform: translateY(-8px);
+
+      &:hover {
+         transform: translateY(-12px);
+      }
+
+      @include a.respond(mobile) {
+         transform: none;
+      }
+   }
+
+   &__badge {
+      display: inline;
+      background: a.$color-primary;
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: a.$radius-full;
+      margin-bottom: 12px;
+      width: fit-content;
+   }
+
+   &__name {
+      font-size: 1.3rem;
+      color: a.$color-primary;
+      margin-bottom: 20px;
+   }
+
+   &__price {
+      font-size: 2rem;
+      font-weight: 800;
+      color: a.$color-primary;
+      margin-bottom: 20px;
+
+      span {
+         font-size: a.$fs-sm;
+         font-weight: 400;
+         color: a.$color-muted;
+      }
+   }
+
+   &__list {
+      margin-bottom: 24px;
+
+      li {
+         padding: 6px 0;
+         color: a.$color-muted;
+         font-size: 0.95rem;
+      }
+   }
+
+   .btn {
+      margin-top: auto;
+      width: 100%;
+   }
+}
