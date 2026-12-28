@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+   <symbol id="home" viewBox="0 0 24 24">
+      <path
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M3 10.5L12 3L21 10.5M5 9V19A2 2 0 0 0 7 21H17A2 2 0 0 0 19 19V9M9 21V14H15V21"
+   />
+   </symbol>
+
+   <symbol id="rocket" viewBox="0 0 24 24">
+      <path
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2zM9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"
+   />
+   </symbol>
+
+   <symbol id="analytics" viewBox="0 0 24 24">
+      <path
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="M3 3V21H21M7 17V13M12 17V9M17 17V5"
+   />
+   </symbol>
+
+   <symbol id="globe" viewBox="0 0 24 24">
+      <circle
+         cx="12"
+         cy="12"
+         r="10"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      <ellipse
+         cx="12"
+         cy="12"
+         rx="4"
+         ry="10"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         d="M2 12H22"
+      />
+   </symbol>
+
+   <symbol id="settings" viewBox="0 0 24 24">
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         d="M10.1 4.8L10.6 2.1H13.4L13.9 4.8A7.45 7.45 0 0 1 17.29 6.76L19.87 5.84L21.27 8.26L19.19 10.05A7.45 7.45 0 0 1 19.19 13.95L21.27 15.74L19.87 18.16L17.29 17.24A7.45 7.45 0 0 1 13.9 19.2L13.4 21.9H10.6L10.1 19.2A7.45 7.45 0 0 1 6.71 17.24L4.13 18.16L2.73 15.74L4.81 13.95A7.45 7.45 0 0 1 4.81 10.05L2.73 8.26L4.13 5.84L6.71 6.76A7.45 7.45 0 0 1 10.1 4.8Z"
+      />
+      <circle
+         cx="12"
+         cy="12"
+         r="3"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      </symbol>
+
+   <symbol id="profile" viewBox="0 0 24 24">
+      <circle
+         cx="12"
+         cy="12"
+         r="10"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      <circle
+         cx="12"
+         cy="10"
+         r="3"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         d="M7 20.66V19A2 2 0 0 1 9 17H15A2 2 0 0 1 17 19V20.66"
+      />
+   </symbol>
+
+   <symbol id="search" viewBox="0 0 24 24">
+      <circle
+         cx="10.5"
+         cy="10.5"
+         r="7.5"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+      />
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         d="M15.8 15.8L21 21"
+      />
+   </symbol>
+
+   <symbol id="bell" viewBox="0 0 24 24">
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         d="M18 8A6 6 0 0 0 6 8C6 15 3 17 3 17H21C21 17 18 15 18 8ZM10.3 21A1.94 1.94 0 0 0 13.7 21"
+      />
+   </symbol>
+
+   <symbol id="plus" viewBox="0 0 24 24">
+      <path
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         d="M12 5V19M5 12H19"
+      />
+   </symbol>
+</svg>

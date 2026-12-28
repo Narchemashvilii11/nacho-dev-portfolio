@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Plerix – Developer Cloud Dashboard Demo</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-950">
+   <div class="flex min-h-screen lg:h-screen lg:overflow-hidden">
+      <aside class="hidden h-full lg:flex lg:w-64 flex-col justify-between bg-slate-900  border-r-2 border-slate-800">
+         <div>
+            <div class="flex items-center gap-3 border-b-2 border-slate-800 h-22 px-6 mb-3">
+               <img src="./images/logo.png" alt="Logo" class="w-6">
+               <span class="text-white text-lg font-bold">Plerix</span>
+            </div>
+
+            <nav>
+               <ul>
+                  <li class="px-3 border-l-4 border-indigo-400 mb-1.5"><a href="#" class="flex items-center gap-2 py-1.5 px-2 transition duration-300 bg-indigo-500/15  hover:bg-indigo-500/15 hover:text-indigo-300 rounded-lg">
+                     <svg class="w-5 h-5 text-indigo-300"><use href="./icons.svg#home"></use></svg>
+                     <span class="text-indigo-300">Overview</span>
+                  </a></li>
+
+                  <li class="px-3 border-l-4 border-slate-900 mb-1.5"><a href="#" class="flex items-center gap-2 py-1.5 px-2 transition duration-300 hover:bg-indigo-500/15 hover:text-indigo-300 rounded-lg">
+                     <svg class="w-5 h-5 text-slate-400"><use href="./icons.svg#rocket"></use></svg>
+                     <span class="text-slate-400">Deployments</span>
+                  </a></li>
+                  
+                  <li class="px-3 border-l-4 border-slate-900 mb-1.5"><a href="#" class="flex items-center gap-2 py-1.5 px-2 transition duration-300 hover:bg-indigo-500/15 hover:text-indigo-300 rounded-lg">
+                     <svg class="w-5 h-5 text-slate-400"><use href="./icons.svg#analytics"></use></svg>
+                     <span class="text-slate-400">Analytics</span>
+                  </a></li>
+
+                  <li class="px-3 border-l-4 border-slate-900 mb-1.5"><a href="#" class="flex items-center gap-2 py-1.5 px-2 transition duration-300 hover:bg-indigo-500/15 hover:text-indigo-300 rounded-lg">
+                     <svg class="w-5 h-5 text-slate-400"><use href="./icons.svg#globe"></use></svg>
+                     <span class="text-slate-400">Domains</span>
+                  </a></li>
+
+                  <li class="px-3 border-l-4 border-slate-900"><a href="#" class="flex items-center gap-2 py-1.5 px-2 transition duration-300 hover:bg-indigo-500/15 hover:text-indigo-300 rounded-lg">
+                     <svg class="w-5 h-5 text-slate-400"><use href="./icons.svg#settings"></use></svg>
+                     <span class="text-slate-400">Settings</span>
+                  </a></li>
+               </ul>
+            </nav>
+         </div>
+         
+
+         <div class="flex items-center gap-3 py-6 px-5 border-t-2 border-slate-800">
+            <span class="group inline-flex bg-slate-800 rounded-full p-2 cursor-pointer transition duration-300 hover:bg-slate-700">
+               <svg class="w-6 h-6 text-slate-400 transition duration-300 group-hover:text-white"><use href="./icons.svg#profile"></use></svg>
+            </span>
+
+            <span class="py-1 px-3 text-sm border-1 border-slate-800 text-slate-400 rounded-3xl">Pro Plan</span>
+         </div>
+      </aside>
+
+      <main class="flex-1 min-w-0 lg:h-full lg:overflow-y-auto">
+         <header class="flex justify-between items-center h-22 px-8 border-b-2 border-slate-800">
+            <div class="flex items-center gap-4">
+               <details class="relative lg:hidden">
+                  <summary class="list-none text-2xl md:text-3xl text-indigo-500 font-bold cursor-pointer">☰</summary>
+                  <div class="absolute top-10 bg-slate-900 rounded-lg w-40">
+                     <a href="#" class="block py-2 px-3 rounded-lg bg-indigo-500/15 text-indigo-300 mb-1">Overview</a>
+                     <a href="#" class="block py-2 px-3 rounded-lg text-slate-400 mb-1 transition duration-300 hover:bg-indigo-500/15">Deployments</a>
+                     <a href="#" class="block py-2 px-3 rounded-lg text-slate-400 mb-1 transition duration-300 hover:bg-indigo-500/15">Analytics</a>
+                     <a href="#" class="block py-2 px-3 rounded-lg text-slate-400 mb-1 transition duration-300 hover:bg-indigo-500/15">Domains</a>
+                     <a href="#" class="block py-2 px-3 rounded-lg text-slate-400 mb-1 transition duration-300 hover:bg-indigo-500/15">Settings</a>
+                     <a href="#" class="block py-2 px-3 rounded-lg text-slate-400 mb-1 transition duration-300 hover:bg-indigo-500/15">Notifications</a>
+                     <input type="text" placeholder="Search..." class="w-40 bg-slate-800 text-white placeholder:text-slate-400 border-1 border-slate-800 rounded-md py-1 px-3 focus:outline-none focus:ring-1 ring-indigo-600">
+                  </div>
+               </details>
+               <h2 class="text-white text-3xl md:text-4xl font-bold">Overview</h2>
+            </div>
+
+            <div class="flex items-center gap-4">
+               <div class="hidden md:inline-block relative">
+                  <span class="absolute left-3 top-1/2 -translate-y-1/2">
+                     <svg class="w-5 h-5 text-slate-500"><use href="./icons.svg#search"></use></svg>
+                  </span>
+
+                  <input type="text" placeholder="Search deployments..." class="w-65 bg-slate-900 text-white placeholder:text-slate-400 border-1 border-slate-800 rounded-md py-1 pl-10 focus:outline-none focus:ring-1 ring-indigo-600">
+               </div>
+               
+               <button class="group hidden md:inline-flex bg-slate-900 p-2 rounded-lg cursor-pointer border-1 border-slate-800 transition duration-300 hover:bg-slate-800 hover:border-slate-700">
+                  <svg class="w-5 h-5 text-slate-400 transition duration-300 group-hover:text-white"><use href="./icons.svg#bell"></use></svg>
+               </button>
+
+               <a href="#" class="flex items-center bg-indigo-500 text-white gap-2 py-1.5 px-2 md:px-4 rounded-lg transition duration-300 hover:bg-indigo-600">
+                  <svg class="w-5 h-5 text-white"><use href="./icons.svg#plus"></use></svg>
+                  <span class="hidden md:inline">New Project</span>
+               </a>
+            </div>
+         </header>
+
+         <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-6 py-8 px-8">
+            <div class="bg-slate-900 py-6 px-6 border-2 border-slate-800 rounded-xl">
+               <p class="text-slate-400 mb-2">Total Requests</p>
+               <div class="flex items-center justify-between ">
+                  <p class="text-white text-3xl font-semibold">1.4M</p>
+                  <span class="bg-green-600/40 text-green-300 text-sm rounded-3xl px-2.5 py-0.5">+18.2%</span>
+               </div>
+            </div>
+
+            <div class="bg-slate-900 py-6 px-6 border-2 border-slate-800 rounded-xl">
+               <p class="text-slate-400 mb-2">Active Projects</p>
+               <div class="flex items-center justify-between ">
+                  <p class="text-white text-3xl font-semibold">12</p>
+                  <span class="bg-green-600/40 text-green-300 text-sm rounded-3xl px-2.5 py-0.5">+2</span>
+               </div>
+            </div>
+
+            <div class="bg-slate-900 py-6 px-6 border-2 border-slate-800 rounded-xl">
+               <p class="text-slate-400 mb-2">Avg. Latency</p>
+               <div class="flex items-center justify-between ">
+                  <p class="text-white text-3xl font-semibold">42ms</p>
+                  <span class="bg-green-600/40 text-green-300 text-sm rounded-3xl px-2.5 py-0.5">-6ms</span>
+               </div>
+            </div>
+
+            <div class="bg-slate-900 py-6 px-6 border-2 border-slate-800 rounded-xl">
+               <p class="text-slate-400 mb-2">Success Rate</p>
+               <div class="flex items-center justify-between">
+                  <p class="text-white text-3xl font-semibold">99.9%</p>
+                  <span class="bg-green-600/40 text-green-300 text-sm rounded-3xl px-2.5 py-0.5">+0.1%</span>
+               </div>
+            </div>
+         </section>
+
+         <section class="grid grid-cols-1 md:grid-cols-2 gap-7 py-6 px-8">
+            <div class="px-6 py-5 bg-slate-900  border-2 border-slate-800 rounded-xl">
+               <p class="text-white font-semibold text-lg mb-7">Traffic</p>
+               <div class="flex justify-center items-end gap-3 px-6">
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-30 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Mon</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-45 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Tue</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-40 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Wed</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-50 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Thu</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-30 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Fri</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-48 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Sat</span>
+                  </div>
+
+                  <div class="flex-1 flex flex-col justify-center">
+                     <div class="w-full max-w-10 h-60 bg-indigo-500 rounded-tr-sm rounded-tl-sm mb-2"></div>
+                     <span class="text-slate-400 text-sm text-center">Sun</span>
+                  </div>
+               </div>
+            </div>
+
+            <div class="px-6 py-5 bg-slate-900  border-2 border-slate-800 rounded-xl">
+               <p class="text-white font-semibold text-lg mb-7">Usage</p>
+
+               <div class="mb-8">
+                  <div class="flex justify-between items-center mb-2">
+                     <p class="text-slate-400 font-medium">Frontend</p>
+                     <p class="text-slate-200 font-medium">78%</p>
+                  </div>
+                  <div class="bg-slate-800 w-full h-3.5 rounded-full">
+                     <div class="w-39/50 h-3.5 bg-indigo-500 rounded-full"></div>
+                  </div>
+               </div>
+
+               <div class="mb-8">
+                  <div class="flex justify-between items-center mb-2">
+                     <p class="text-slate-400 font-medium">API</p>
+                     <p class="text-slate-200 font-medium">62%</p>
+                  </div>
+                  <div class="bg-slate-800 w-full h-3.5 rounded-full">
+                     <div class="w-31/50 h-3.5 bg-indigo-500 rounded-full"></div>
+                  </div>
+               </div>
+
+               <div class="mb-8">
+                  <div class="flex justify-between items-center mb-2">
+                     <p class="text-slate-400 font-medium">Storage</p>
+                     <p class="text-slate-200 font-medium">45%</p>
+                  </div>
+                  <div class="bg-slate-800 w-full h-3.5 rounded-full">
+                     <div class="w-9/20 h-3.5 bg-indigo-500 rounded-full"></div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section class="py-6 px-8">
+            <div class="px-6 py-5 bg-slate-900  border-2 border-slate-800 rounded-xl">
+               <p class="text-white font-semibold text-lg mb-7">Recent Deployments</p>
+
+               <div class="overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                     <thead>
+                        <tr class="border-b-2 border-slate-800">
+                           <th class="text-slate-400 py-3 pr-6 font-medium whitespace-nowrap">Project</th>
+                           <th class="text-slate-400 py-3 pr-6 font-medium whitespace-nowrap">Branch</th>
+                           <th class="text-slate-400 py-3 pr-6 font-medium whitespace-nowrap">Status</th>
+                           <th class="text-slate-400 py-3 pr-6 font-medium whitespace-nowrap">Duration</th>
+                           <th class="text-slate-400 py-3 font-medium whitespace-nowrap">Updated</th>
+                        </tr>
+                     </thead>
+
+                     <tbody>
+                        <tr class="border-b-2 border-slate-800">
+                           <td class="py-3 pr-6 text-slate-200">nexora-web</td>
+                           <td class="py-3 pr-6 text-slate-200">main</td>
+                           <td class="py-3 pr-6">
+                              <span class="bg-green-600/40 text-green-300 text-sm rounded-3xl px-2.5 py-1">Ready</span>
+                           </td>
+                           <td class="py-3 pr-6 text-slate-400">38s</td>
+                           <td class="py-3 text-slate-400">2m ago</td>
+                        </tr>
+
+                        <tr class="border-b-2 border-slate-800">
+                           <td class="py-3 pr-6 text-slate-200">docs-site</td>
+                           <td class="py-3 pr-6 text-slate-200">feat-v2</td>
+                           <td class="py-3 pr-6">
+                              <span class="bg-yellow-600/40 text-yellow-300 text-sm rounded-3xl px-2.5 py-1">Building</span>
+                           </td>
+                           <td class="py-3 pr-6 text-slate-400">14s</td>
+                           <td class="py-3 text-slate-400">5m ago</td>
+                        </tr>
+
+                        <tr class="border-b-2 border-slate-800">
+                           <td class="py-3 pr-6 text-slate-200">nexora-web</td>
+                           <td class="py-3 pr-6 text-slate-200">hotfix</td>
+                           <td class="py-3 pr-6">
+                              <span class="bg-red-600/40 text-red-300 text-sm rounded-3xl px-2.5 py-1">Failed</span>
+                           </td>
+                           <td class="py-3 pr-6 text-slate-400">52s</td>
+                           <td class="py-3 text-slate-400">1h ago</td>
+                        </tr>
+                     </tbody>
+                  </table>
+               </div>
+               
+            </div>
+         </section>
+      </main>
+   </div>
+</body>
+</html>
